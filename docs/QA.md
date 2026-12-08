@@ -1,3 +1,7 @@
+# RC4 browser acceptance
+
+The `tools/browser_ui.py` gate drives the actual application in Chromium over a local HTTP server: start, scanner, journal, two manual saves, corrupt primary, load backup, persist quality settings, stop HTTP origin and reload via the service worker. Pointer capture is stubbed for automation, and the UI uses Canvas 2D; GPU and physical input remain unverified. Consult the current Actions log for results.
+
 # RC4 candidate
 
 New tests cover storage corruption, invalid snapshots, quota failure, weapon timers, quality bounds, scope-limited offline cache and request filtering. CI software Chromium rendering remains required. Browser cache unit tests do not alone certify offline navigation, GPU performance or human completion. Hardware and balance acceptance outstanding.

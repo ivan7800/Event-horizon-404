@@ -285,7 +285,7 @@ function readValidatedSave(storage,key){for(const slot of [key,key+'-backup']){t
 function writeValidatedSave(storage,key,state){const raw=serialize(state);if(!restore(raw,true,true,true))return false;
  try{const previous=storage.getItem(key);if(restore(previous,true,true,true))storage.setItem(key+'-backup',previous);storage.setItem(key,raw);return storage.getItem(key)===raw;}catch{return false;}
 }
-function visualQuality(value){return ({low:.65,balanced:1,high:1.5})[value]||1;}
+function visualQuality(value){return value==='low'?.65:value==='high'?1.5:1;}
 function visibleDeckObject(s,o,maxDistance=55){return deckOf(s)===deckOf(o)&&Math.hypot(s.x-o.x,s.z-o.z)<=maxDistance;}
 
 if(typeof module!=='undefined')module.exports={readValidatedSave,writeValidatedSave,visualQuality,visibleDeckObject,ABYSS_CASES,ABYSS_EVENTS,abyssTargets,abyssResolve,abyssTick,abyssVisuals,abyssEpilogue,scannerPulse,scannerContacts,DIFFICULTY,difficultyProfile,ELITE_ATTACKS,eliteProfile,guideTarget,planRoute,CHECKPOINT_KEY,checkpointSafe,MAP,CELL,HEIGHT,doors,terminals,logs,anomaly,spawn,newState,cell,blocked,move,focused,interact,objectives,pos,props,sectorAt,advanceDoors,weapons,supplies,training,collect,equip,reload,damage,useResource,hazardAt,survivalTick,fire,serialize,restore,SAVE_KEY,enemyTypes,enemySpawns,livingEnemies,shownEnemies,enemyTick,enemyThreat,emitNoise,unobstructed,navStep,researchPanel,resolveResearch,objectiveTarget,objectiveText,journalEntries,endingFor,phaseEntry,phaseExit,phaseEcho,phaseWall,phaseTargets,phaseInteract,gravityAt,beyondTick,phaseVisuals,campaignNodes,campaignChapters,campaignSpawns,campaignTargets,chapterNumber,campaignEndings,campaignBoss};
