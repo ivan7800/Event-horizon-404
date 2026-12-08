@@ -241,7 +241,7 @@ function planRoute(s,target=guideTarget(s)){
  const route=[];for(let i=end;i>=0;i=queue[i].parent)route.push({x:queue[i].x,z:queue[i].z});route.reverse();
  let distance=0,door=null,points=route;
  for(let i=1;i<route.length;i++){distance+=Math.hypot(route[i].x-route[i-1].x,route[i].z-route[i-1].z);
-  if(!door){const p=route[i],d=doorAt(Math.floor(p.x/CELL),Math.floor(p.z/CELL));if(d&&s.door[d.id]<.92){door={...d,...pos(d.x,d.z)};points=route.slice(0,i);}}
+  if(!door){const p=route[i],q=route[i-1];const near=(x,z,d)=>Math.hypot(x-Math.max(d.x*CELL,Math.min(x,(d.x+1)*CELL)),z-Math.max(d.z*CELL,Math.min(z,(d.z+1)*CELL)))<.34;const d=doors.find(d=>s.door[d.id]<.92&&(near(p.x,p.z,d)||near((p.x+q.x)/2,(p.z+q.z)/2,d)));if(d){door={...d,...pos(d.x,d.z)};points=route.slice(0,i);}}
  }
  return {points,reachable:true,distance:distance+Math.hypot(route.at(-1).x-target.x,route.at(-1).z-target.z),door,target};
 }
