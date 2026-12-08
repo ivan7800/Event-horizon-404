@@ -1,4 +1,7 @@
-# EVENT HORIZON 404 — Industrial Horror v1.0.0-rc.2
+# EVENT HORIZON 404 — Into the Abyss v1.0.0-rc.3
+
+Three optional investigations in the existing decks, each with a separate clue, keypad puzzle, one-time resource reward and an epilogue addition. Violet markers on the map identify accessible investigation objects. Complete them before leaving each deck; they never gate the main campaign. Six location-triggered paranormal events add radio messages, a transient apparition and sanity loss. Q / LT activates a six-second scanner revealing nearby hostile contacts on the map, with a 22-second cooldown and noise tradeoff. Save migration preserves old campaigns. No new rooms, physical weapons, recorded speech, or measured campaign length.
+
 
 RC2: eight original procedural low-poly creature profiles, oriented articulated limbs, armor, visors and visible elite windups; both original weapons have a separate WebGL first-person mesh pass with recoil and reload motion. Canvas retains its SVG weapon overlay and receives enhanced creature sprites and vignette. Additional ceiling pipes, brackets and floor grates; new alloy and organic surface shaders; upgraded black-hole viewport. Lighting remains approximate and contact shadows are stylized, not real projected shadows. No new weapons, rooms or simulation rules. WebGL shader execution and visual quality require browser/GPU QA.
 

@@ -19,3 +19,5 @@
 
 /* WebGL has an actual view-space weapon mesh; Canvas retains the SVG HUD. */
 #view[data-backend="webgl"]~#hud #weapon-view{visibility:hidden}
+
+#abyss-status{display:block;color:#c5a1ef;margin-top:.25rem;font-size:.72rem;letter-spacing:.04em}
