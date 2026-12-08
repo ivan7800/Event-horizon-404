@@ -1,3 +1,8 @@
+# v1.0.0-rc.3 — Into the Abyss
+
+- Three optional investigations, six unique paranormal events, scanner tool, journal and epilogue additions.
+- Optional content uses existing decks; no new mandatory gates. Original combat, graphics and four endings retained.
+
 # v1.0.0-rc.2 — Industrial Horror
 
 - Eight oriented creature mesh profiles, articulated limbs, attack cues and corpse meshes.

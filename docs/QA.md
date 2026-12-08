@@ -1,3 +1,7 @@
+# RC3 candidate
+
+New tests exercise optional investigation availability, one-time rewards, progression-independent clues, save validation, scanner cooldown and event uniqueness. Actual CI and browser results must be checked on the current commit. Physical hardware and full human campaign remain unverified.
+
 # RC2 candidate
 
 New tests cover eight enemy profiles, living/corpse/attack mesh geometry, orthonormal tube frames, first-person weapon geometry and movement, and industrial material IDs. These are geometry/math tests; they do not prove actual shader compilation, physical GPU rendering, frame rate or visual quality. Gameplay unchanged. Browser and hardware acceptance remain outstanding.
