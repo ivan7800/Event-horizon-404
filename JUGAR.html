@@ -282,14 +282,14 @@ function checkpointSafe(s){return !s.dead&&!s.done&&s.health>=25&&s.oxygen>=25&&
 
 /* RC3 optional investigations: independent of the twelve mandatory milestones. */
 const ABYSS_CASES=[
- {id:'blackbox',title:'La caja negra',deck:0,minStage:1,clue:{...pos(3,3),title:'Registro 314 · La caja negra',text:'El canal de emergencia invierte el orden de las señales. Recepción: 4, 1, 3. Introduce los dígitos en orden inverso.'},console:{...pos(6,5),label:'Descifrar caja negra'},code:'314',reward:{ammo:12,medkits:1},epilogue:'La caja negra conserva una prueba de que la llamada precedió a la desaparición.'},
- {id:'medical',title:'Los nombres de los ausentes',deck:1,minStep:1,clue:{...pos(4,17),title:'Registro 526 · Triage',text:'Tres pacientes siguen vivos en las fichas: 5, 2 y 6. El terminal pide sus identificadores en ese orden.'},console:{...pos(10,19),label:'Recuperar archivo médico'},code:'526',reward:{medkits:2,oxygenPacks:2},epilogue:'Los nombres recuperados impiden que toda la tripulación desaparezca del registro histórico.'},
- {id:'mirror',title:'El mensaje que nunca enviamos',deck:2,minStep:3,clue:{...pos(4,26),title:'Registro 207 · Paradoja',text:'El repetidor muestra 7-0-2. La copia del mañana siempre se lee de derecha a izquierda.'},console:{...pos(10,28),label:'Abrir archivo del espejo'},code:'207',reward:{cells:12,ammo:8},epilogue:'El mensaje del espejo revela que otras versiones del ingeniero intentaron cerrar el horizonte.'}
+ {id:'blackbox',title:'La caja negra',deck:0,minStage:1,clue:{...pos(3,3),title:'Registro A-17 · La caja negra',text:'El canal de emergencia invierte el orden de las señales. Recepción: 4, 1, 3. Introduce los dígitos en orden inverso.'},console:{...pos(6,5),label:'Descifrar caja negra'},code:'314',reward:{ammo:12,medkits:1},epilogue:'La caja negra conserva una prueba de que la llamada precedió a la desaparición.'},
+ {id:'medical',title:'Los nombres de los ausentes',deck:1,minStep:1,clue:{...pos(4,17),title:'Registro M-08 · Triage',text:'Tres pacientes siguen vivos en las fichas: 5, 2 y 6. El terminal pide sus identificadores en ese orden.'},console:{...pos(10,19),label:'Recuperar archivo médico'},code:'526',reward:{medkits:2,oxygenPacks:2},epilogue:'Los nombres recuperados impiden que toda la tripulación desaparezca del registro histórico.'},
+ {id:'mirror',title:'El mensaje que nunca enviamos',deck:2,minStep:3,clue:{...pos(4,26),title:'Registro H-12 · Paradoja',text:'El repetidor muestra 7-0-2. La copia del mañana siempre se lee de derecha a izquierda.'},console:{...pos(10,28),label:'Abrir archivo del espejo'},code:'207',reward:{cells:12,ammo:8},epilogue:'El mensaje del espejo revela que otras versiones del ingeniero intentaron cerrar el horizonte.'}
 ];
 const ABYSS_EVENTS=[
  {id:'knock',deck:0,minStage:1,...pos(5,5),text:'INTERFERENCIA · Tres golpes desde el interior del casco. «No abras la puerta».'},
  {id:'ghost',deck:0,minStage:2,...pos(11,3),text:'ECO · La voz de Vega pronuncia tu nombre antes de que hables.'},
- {id:'triage',deck:1,minStep:1,...pos(7,16),text:'RADIO · «Hay seis pacientes. Hay siete sombras».'},
+ {id:'triage',deck:1,minStep:1,...pos(6,16),text:'RADIO · «Hay seis pacientes. Hay siete sombras».'},
  {id:'clock',deck:1,minStep:2,...pos(10,17),text:'ANOMALÍA · El reloj del traje retrocede. Una figura se materializa.'},
  {id:'mirror',deck:2,minStep:3,...pos(7,23),text:'ECO · «No es la primera vez que llegas hasta aquí».'},
  {id:'last',deck:2,minStep:4,...pos(10,26),text:'RADIO · Tu propia voz: «No confíes en la versión que salga de aquí».'}

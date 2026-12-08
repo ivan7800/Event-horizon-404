@@ -8,3 +8,5 @@ test('event is local, one-shot and affects sanity',()=>{const s=ready();const e=
 test('optional investigation state persists and rejects invalid reward history',()=>{const s=ready();s.abyss.clues=['blackbox'];s.abyss.solved=['blackbox'];const r=w.restore(w.serialize(s),true,true,true);a.ok(r);a.deepEqual(r.abyss.solved,['blackbox']);s.abyss.clues=[];a.equal(w.restore(w.serialize(s),true,true,true),null);});
 test('legacy saves migrate with empty optional progress',()=>{const s=w.newState(true,true,true);delete s.abyss;const r=w.restore(w.serialize(s),true,true,true);a.ok(r);a.deepEqual(r.abyss.solved,[]);});
 test('optional content absent from legacy noncampaign and temporal phase',()=>{a.equal(w.abyssTargets(w.newState()).length,0);const s=ready();s.beyond.phase=true;a.equal(w.abyssTargets(s).length,0);});
+test('paranormal events have physically accessible trigger positions',()=>{const s=ready();for(const e of w.ABYSS_EVENTS)a.equal(w.blocked(s,e.x,e.z),false,e.id);});
+test('archive titles do not expose keypad solutions',()=>{for(const d of w.ABYSS_CASES)a.equal(d.clue.title.includes(d.code),false);});
