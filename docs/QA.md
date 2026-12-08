@@ -1,3 +1,7 @@
+# RC1 candidate
+
+New regression suite covers routing, difficulty migration, checkpoint eligibility and elite profiles. CI results must be checked on the actual commit. Physical GPU, controller, complete playthrough, subjective balance and browser persistence still require validation. No commercial quality claim.
+
 # QA — v0.9.0 Voices from the Void
 
 - 107/107 pruebas Node: 94 heredadas y 13 nuevas. Casos de mezcla por sector, tensión, oxígeno, cordura, fase, paneo, mute, pausa, límites de voces, señales de transición y ausencia de Web Audio. Los tests del motor usan nodos simulados; no son pruebas acústicas.
