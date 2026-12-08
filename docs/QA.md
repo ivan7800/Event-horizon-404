@@ -1,3 +1,7 @@
+# Pages deployment reliability
+
+RC4's custom deployment failed after successful tests: the initial artifact lookup returned zero matching artifacts, and retrying the same run created two artifacts named `github-pages`. Pages now separates build and deploy, names artifacts by run ID and build attempt, passes the exact name via the build job output, and checks visibility through the GitHub API before deployment. Failed deploy-only retries reuse the original build artifact. The game code, 142-test suite, browser checks and reproducible build requirements are unchanged. Deployment success must be confirmed on the new main commit.
+
 # RC4 browser acceptance
 
 The `tools/browser_ui.py` gate drives the actual application in Chromium over a local HTTP server: start, scanner, journal, two manual saves, corrupt primary, load backup, persist quality settings, stop HTTP origin and reload via the service worker. Pointer capture is stubbed for automation, and the UI uses Canvas 2D; GPU and physical input remain unverified. Consult the current Actions log for results.
