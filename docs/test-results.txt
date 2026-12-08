@@ -1,0 +1,656 @@
+
+> event-horizon-404@0.9.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: seven sector palettes are distinct
+ok 1 - seven sector palettes are distinct
+  ---
+  duration_ms: 1.550252
+  type: 'test'
+  ...
+# Subtest: danger ducks music and increases stress, drone and heart rate
+ok 2 - danger ducks music and increases stress, drone and heart rate
+  ---
+  duration_ms: 0.376351
+  type: 'test'
+  ...
+# Subtest: phase alters notes and enables echoes
+ok 3 - phase alters notes and enables echoes
+  ---
+  duration_ms: 0.887674
+  type: 'test'
+  ...
+# Subtest: low sanity triggers echoes and stress
+ok 4 - low sanity triggers echoes and stress
+  ---
+  duration_ms: 2.056467
+  type: 'test'
+  ...
+# Subtest: oxygen and sprint increase breathing; toxic area increases air
+ok 5 - oxygen and sprint increase breathing; toxic area increases air
+  ---
+  duration_ms: 0.22159
+  type: 'test'
+  ...
+# Subtest: out of range inputs remain bounded
+ok 6 - out of range inputs remain bounded
+  ---
+  duration_ms: 0.212117
+  type: 'test'
+  ...
+# Subtest: direction is relative to camera orientation and attenuates with distance
+ok 7 - direction is relative to camera orientation and attenuates with distance
+  ---
+  duration_ms: 0.420817
+  type: 'test'
+  ...
+# Subtest: audio initialization is lazy and reused across pause/resume
+ok 8 - audio initialization is lazy and reused across pause/resume
+  ---
+  duration_ms: 2.880597
+  type: 'test'
+  ...
+# Subtest: master mute affects every bus and clears outstanding sounds
+ok 9 - master mute affects every bus and clears outstanding sounds
+  ---
+  duration_ms: 2.0311
+  type: 'test'
+  ...
+# Subtest: volume controls are separate and clamped
+ok 10 - volume controls are separate and clamped
+  ---
+  duration_ms: 2.346229
+  type: 'test'
+  ...
+# Subtest: voice cap prevents runaway polyphony
+ok 11 - voice cap prevents runaway polyphony
+  ---
+  duration_ms: 1.591775
+  type: 'test'
+  ...
+# Subtest: steps follow actual movement and trigger sector, door, phase and reload transitions
+ok 12 - steps follow actual movement and trigger sector, door, phase and reload transitions
+  ---
+  duration_ms: 2.358027
+  type: 'test'
+  ...
+# Subtest: audio unavailable does not prevent game progression
+ok 13 - audio unavailable does not prevent game progression
+  ---
+  duration_ms: 0.326848
+  type: 'test'
+  ...
+# Subtest: legacy rules remain unchanged; new game starts with full sanity
+ok 14 - legacy rules remain unchanged; new game starts with full sanity
+  ---
+  duration_ms: 2.397817
+  type: 'test'
+  ...
+# Subtest: gravity slows movement near anomaly and is neutral elsewhere
+ok 15 - gravity slows movement near anomaly and is neutral elsewhere
+  ---
+  duration_ms: 1.096876
+  type: 'test'
+  ...
+# Subtest: gravity pulls toward anomaly without crossing collision, sanity recovers outside
+ok 16 - gravity pulls toward anomaly without crossing collision, sanity recovers outside
+  ---
+  duration_ms: 4.128327
+  type: 'test'
+  ...
+# Subtest: sanity bounded and invalid time ignored
+ok 17 - sanity bounded and invalid time ignored
+  ---
+  duration_ms: 0.235581
+  type: 'test'
+  ...
+# Subtest: remote or premature portal interaction rejected
+ok 18 - remote or premature portal interaction rejected
+  ---
+  duration_ms: 0.558823
+  type: 'test'
+  ...
+# Subtest: portal encloses temporal pocket, suppresses real-world enemies, and has safe spawn
+ok 19 - portal encloses temporal pocket, suppresses real-world enemies, and has safe spawn
+  ---
+  duration_ms: 0.59005
+  type: 'test'
+  ...
+# Subtest: early return does not complete objective and portal remains available
+ok 20 - early return does not complete objective and portal remains available
+  ---
+  duration_ms: 1.755789
+  type: 'test'
+  ...
+# Subtest: echo alters physical geometry and reveals observer; return enables ending
+ok 21 - echo alters physical geometry and reveals observer; return enables ending
+  ---
+  duration_ms: 2.340731
+  type: 'test'
+  ...
+# Subtest: signal cannot be completed before temporal stabilization
+ok 22 - signal cannot be completed before temporal stabilization
+  ---
+  duration_ms: 0.540827
+  type: 'test'
+  ...
+# Subtest: save in temporal pocket restores exact phase and validated state
+ok 23 - save in temporal pocket restores exact phase and validated state
+  ---
+  duration_ms: 2.859245
+  type: 'test'
+  ...
+# Subtest: legacy save migrates and corrupted phase states rejected
+ok 24 - legacy save migrates and corrupted phase states rejected
+  ---
+  duration_ms: 1.021013
+  type: 'test'
+  ...
+# Subtest: observer illusion is visual only, does not create an enemy
+ok 25 - observer illusion is visual only, does not create an enemy
+  ---
+  duration_ms: 0.168742
+  type: 'test'
+  ...
+# Subtest: campaign adds 14 agents and two sealed decks while legacy mode retains four
+ok 26 - campaign adds 14 agents and two sealed decks while legacy mode retains four
+  ---
+  duration_ms: 1.19347
+  type: 'test'
+  ...
+# Subtest: every new waypoint and objective is physically free
+ok 27 - every new waypoint and objective is physically free
+  ---
+  duration_ms: 1.503563
+  type: 'test'
+  ...
+# Subtest: chapters track original milestones and continue after signal
+ok 28 - chapters track original milestones and continue after signal
+  ---
+  duration_ms: 0.769088
+  type: 'test'
+  ...
+# Subtest: remote or premature wing entry cannot bypass anomaly
+ok 29 - remote or premature wing entry cannot bypass anomaly
+  ---
+  duration_ms: 0.311104
+  type: 'test'
+  ...
+# Subtest: custodian and oxygen gate must be cleared in order
+ok 30 - custodian and oxygen gate must be cleared in order
+  ---
+  duration_ms: 1.135513
+  type: 'test'
+  ...
+# Subtest: both decks are navigable between all objectives (sampled grid)
+ok 31 - both decks are navigable between all objectives (sampled grid)
+  ---
+  duration_ms: 59.576939
+  type: 'test'
+  ...
+# Subtest: elite takes damage from actual weapon simulation
+ok 32 - elite takes damage from actual weapon simulation
+  ---
+  duration_ms: 1.388111
+  type: 'test'
+  ...
+# Subtest: supplies are finite and cannot be duplicated
+ok 33 - supplies are finite and cannot be duplicated
+  ---
+  duration_ms: 0.376162
+  type: 'test'
+  ...
+# Subtest: route and final gate refuse active elites
+ok 34 - route and final gate refuse active elites
+  ---
+  duration_ms: 0.924279
+  type: 'test'
+  ...
+# Subtest: campaign ending false/transmit
+ok 35 - campaign ending false/transmit
+  ---
+  duration_ms: 0.779103
+  type: 'test'
+  ...
+# Subtest: campaign ending false/isolate
+ok 36 - campaign ending false/isolate
+  ---
+  duration_ms: 0.355931
+  type: 'test'
+  ...
+# Subtest: campaign ending true/transmit
+ok 37 - campaign ending true/transmit
+  ---
+  duration_ms: 0.339636
+  type: 'test'
+  ...
+# Subtest: campaign ending true/isolate
+ok 38 - campaign ending true/isolate
+  ---
+  duration_ms: 0.36194
+  type: 'test'
+  ...
+# Subtest: legacy save migrates to 18 agents and preserves original progress
+ok 39 - legacy save migrates to 18 agents and preserves original progress
+  ---
+  duration_ms: 0.704891
+  type: 'test'
+  ...
+# Subtest: campaign checkpoint restores route, oxygen, rescue and elite status
+ok 40 - campaign checkpoint restores route, oxygen, rescue and elite status
+  ---
+  duration_ms: 2.016658
+  type: 'test'
+  ...
+# Subtest: corrupt campaign gate rejected
+ok 41 - corrupt campaign gate rejected
+  ---
+  duration_ms: 0.32159
+  type: 'test'
+  ...
+# Subtest: objective follows moving elite then returns to mission terminal
+ok 42 - objective follows moving elite then returns to mission terminal
+  ---
+  duration_ms: 0.209653
+  type: 'test'
+  ...
+# Subtest: containment oxygen hazard stops once repaired
+ok 43 - containment oxygen hazard stops once repaired
+  ---
+  duration_ms: 0.262822
+  type: 'test'
+  ...
+# Subtest: all patrol waypoints are free and enemy ids distinct
+ok 44 - all patrol waypoints are free and enemy ids distinct
+  ---
+  duration_ms: 2.603182
+  type: 'test'
+  ...
+# Subtest: encounters activate according to mission progression
+ok 45 - encounters activate according to mission progression
+  ---
+  duration_ms: 0.245717
+  type: 'test'
+  ...
+# Subtest: closed doors prevent detection and navigation
+ok 46 - closed doors prevent detection and navigation
+  ---
+  duration_ms: 5.247247
+  type: 'test'
+  ...
+# Subtest: navigation can cross an opened service door
+ok 47 - navigation can cross an opened service door
+  ---
+  duration_ms: 0.864149
+  type: 'test'
+  ...
+# Subtest: visible player triggers chase and enemy closes distance
+ok 48 - visible player triggers chase and enemy closes distance
+  ---
+  duration_ms: 0.808886
+  type: 'test'
+  ...
+# Subtest: quiet movement in darkness reduces detection range
+ok 49 - quiet movement in darkness reduces detection range
+  ---
+  duration_ms: 0.365485
+  type: 'test'
+  ...
+# Subtest: sprinting or shot noise attracts blind enemy outside sight range
+ok 50 - sprinting or shot noise attracts blind enemy outside sight range
+  ---
+  duration_ms: 0.633886
+  type: 'test'
+  ...
+# Subtest: attack causes bounded damage and respects cooldown
+ok 51 - attack causes bounded damage and respects cooldown
+  ---
+  duration_ms: 0.272857
+  type: 'test'
+  ...
+# Subtest: enemy attacks can kill the player
+ok 52 - enemy attacks can kill the player
+  ---
+  duration_ms: 0.290403
+  type: 'test'
+  ...
+# Subtest: two pistol hits neutralize phased creature, corpse no longer attacks
+ok 53 - two pistol hits neutralize phased creature, corpse no longer attacks
+  ---
+  duration_ms: 1.183224
+  type: 'test'
+  ...
+# Subtest: enemy state persists, invalid hp is rejected
+ok 54 - enemy state persists, invalid hp is rejected
+  ---
+  duration_ms: 0.799542
+  type: 'test'
+  ...
+# Subtest: old v0.4 save migrates with fresh enemies
+ok 55 - old v0.4 save migrates with fresh enemies
+  ---
+  duration_ms: 0.188852
+  type: 'test'
+  ...
+# Subtest: long simulation does not put enemies inside walls
+ok 56 - long simulation does not put enemies inside walls
+  ---
+  duration_ms: 117.334476
+  type: 'test'
+  ...
+# Subtest: lost contact decays to patrol
+ok 57 - lost contact decays to patrol
+  ---
+  duration_ms: 2.05811
+  type: 'test'
+  ...
+# Subtest: hostile behind closed bulkhead cannot be damaged
+ok 58 - hostile behind closed bulkhead cannot be damaged
+  ---
+  duration_ms: 0.350753
+  type: 'test'
+  ...
+# Subtest: player movement cannot push through a live enemy
+ok 59 - player movement cannot push through a live enemy
+  ---
+  duration_ms: 1.295172
+  type: 'test'
+  ...
+# Subtest: WebGL static geometry is finite and triangle-aligned
+ok 60 - WebGL static geometry is finite and triangle-aligned
+  ---
+  duration_ms: 501.834934
+  type: 'test'
+  ...
+# Subtest: all six visual zones have distinct finite palettes
+ok 61 - all six visual zones have distinct finite palettes
+  ---
+  duration_ms: 0.414117
+  type: 'test'
+  ...
+# Subtest: industrial art zones map to intended rooms
+ok 62 - industrial art zones map to intended rooms
+  ---
+  duration_ms: 0.132408
+  type: 'test'
+  ...
+# Subtest: new screen and hazard material identifiers exist in generated geometry
+ok 63 - new screen and hazard material identifiers exist in generated geometry
+  ---
+  duration_ms: 129.042268
+  type: 'test'
+  ...
+# Subtest: procedural wear is deterministic and bounded
+ok 64 - procedural wear is deterministic and bounded
+  ---
+  duration_ms: 0.474588
+  type: 'test'
+  ...
+# Subtest: all creature models and corpses produce finite triangle geometry
+ok 65 - all creature models and corpses produce finite triangle geometry
+  ---
+  duration_ms: 1.310584
+  type: 'test'
+  ...
+# Subtest: research cannot resolve remotely, and direct interaction cannot bypass circuit
+ok 66 - research cannot resolve remotely, and direct interaction cannot bypass circuit
+  ---
+  duration_ms: 3.826467
+  type: 'test'
+  ...
+# Subtest: wrong circuit rejected, correct one issues card and advances
+ok 67 - wrong circuit rejected, correct one issues card and advances
+  ---
+  duration_ms: 1.003547
+  type: 'test'
+  ...
+# Subtest: authorization gates lab doors
+ok 68 - authorization gates lab doors
+  ---
+  duration_ms: 0.43559
+  type: 'test'
+  ...
+# Subtest: objective follows report and then anomaly; code cannot bypass missing clue
+ok 69 - objective follows report and then anomaly; code cannot bypass missing clue
+  ---
+  duration_ms: 1.420089
+  type: 'test'
+  ...
+# Subtest: journal has only discovered entries, no duplicates
+ok 70 - journal has only discovered entries, no duplicates
+  ---
+  duration_ms: 0.716359
+  type: 'test'
+  ...
+# Subtest: both final choices require confirmation and produce distinct outcomes
+ok 71 - both final choices require confirmation and produce distinct outcomes
+  ---
+  duration_ms: 1.7298
+  type: 'test'
+  ...
+# Subtest: optional evidence changes epilogue wording
+ok 72 - optional evidence changes epilogue wording
+  ---
+  duration_ms: 0.286087
+  type: 'test'
+  ...
+# Subtest: research saves persist and reject contradictory flags
+ok 73 - research saves persist and reject contradictory flags
+  ---
+  duration_ms: 1.6623
+  type: 'test'
+  ...
+# Subtest: legacy stage 2 saves migrate without repeating completed puzzles
+ok 74 - legacy stage 2 saves migrate without repeating completed puzzles
+  ---
+  duration_ms: 0.822948
+  type: 'test'
+  ...
+# Subtest: research mission reachable via continuous movement and nearby interactions
+ok 75 - research mission reachable via continuous movement and nearby interactions
+  ---
+  duration_ms: 16.361384
+  type: 'test'
+  ...
+# Subtest: rescue cache reachable by normal interaction and cannot duplicate loot
+ok 76 - rescue cache reachable by normal interaction and cannot duplicate loot
+  ---
+  duration_ms: 4.220926
+  type: 'test'
+  ...
+# Subtest: second weapon is collected and switching preserves ammo
+ok 77 - second weapon is collected and switching preserves ammo
+  ---
+  duration_ms: 0.405224
+  type: 'test'
+  ...
+# Subtest: fire obeys cooldown, hits visible calibration target once
+ok 78 - fire obeys cooldown, hits visible calibration target once
+  ---
+  duration_ms: 1.489332
+  type: 'test'
+  ...
+# Subtest: fire cannot hit through closed bulkhead
+ok 79 - fire cannot hit through closed bulkhead
+  ---
+  duration_ms: 0.368229
+  type: 'test'
+  ...
+# Subtest: reload transfers reserve only upon completion and conserves ammo
+ok 80 - reload transfers reserve only upon completion and conserves ammo
+  ---
+  duration_ms: 0.584001
+  type: 'test'
+  ...
+# Subtest: weapon switch cancels reload without losing reserve
+ok 81 - weapon switch cancels reload without losing reserve
+  ---
+  duration_ms: 0.246598
+  type: 'test'
+  ...
+# Subtest: empty weapon cannot fire or create ammo
+ok 82 - empty weapon cannot fire or create ammo
+  ---
+  duration_ms: 0.271425
+  type: 'test'
+  ...
+# Subtest: medical kit capped at 100 and not consumed when full
+ok 83 - medical kit capped at 100 and not consumed when full
+  ---
+  duration_ms: 0.280638
+  type: 'test'
+  ...
+# Subtest: oxygen loss in lab, refill and normal recovery
+ok 84 - oxygen loss in lab, refill and normal recovery
+  ---
+  duration_ms: 0.631322
+  type: 'test'
+  ...
+# Subtest: suffocation causes death; dead state cannot shoot or heal
+ok 85 - suffocation causes death; dead state cannot shoot or heal
+  ---
+  duration_ms: 1.308852
+  type: 'test'
+  ...
+# Subtest: stamina drains while sprinting, recovers at rest
+ok 86 - stamina drains while sprinting, recovers at rest
+  ---
+  duration_ms: 0.310584
+  type: 'test'
+  ...
+# Subtest: save round trip preserves progress and rejects invalid snapshots
+ok 87 - save round trip preserves progress and rejects invalid snapshots
+  ---
+  duration_ms: 1.443904
+  type: 'test'
+  ...
+# Subtest: save rejects invalid inventory, duplicate loot and dead states
+ok 88 - save rejects invalid inventory, duplicate loot and dead states
+  ---
+  duration_ms: 0.62328
+  type: 'test'
+  ...
+# Subtest: all supply positions inside free space and reachable on existing map
+ok 89 - all supply positions inside free space and reachable on existing map
+  ---
+  duration_ms: 0.280819
+  type: 'test'
+  ...
+# Subtest: map rectangular and sealed
+ok 90 - map rectangular and sealed
+  ---
+  duration_ms: 1.051669
+  type: 'test'
+  ...
+# Subtest: door metadata matches map
+ok 91 - door metadata matches map
+  ---
+  duration_ms: 0.212287
+  type: 'test'
+  ...
+# Subtest: spawn free and all targets inside station
+ok 92 - spawn free and all targets inside station
+  ---
+  duration_ms: 0.514136
+  type: 'test'
+  ...
+# Subtest: blocked wall and out of bounds
+ok 93 - blocked wall and out of bounds
+  ---
+  duration_ms: 0.179307
+  type: 'test'
+  ...
+# Subtest: closed door blocks and open door passes
+ok 94 - closed door blocks and open door passes
+  ---
+  duration_ms: 0.362911
+  type: 'test'
+  ...
+# Subtest: locked door requires power
+ok 95 - locked door requires power
+  ---
+  duration_ms: 0.248761
+  type: 'test'
+  ...
+# Subtest: movement yaw and collision
+ok 96 - movement yaw and collision
+  ---
+  duration_ms: 8.805194
+  type: 'test'
+  ...
+# Subtest: diagonal speed normalized
+ok 97 - diagonal speed normalized
+  ---
+  duration_ms: 0.257304
+  type: 'test'
+  ...
+# Subtest: focus door from approach
+ok 98 - focus door from approach
+  ---
+  duration_ms: 0.99257
+  type: 'test'
+  ...
+# Subtest: no interaction through wall
+ok 99 - no interaction through wall
+  ---
+  duration_ms: 0.571702
+  type: 'test'
+  ...
+# Subtest: terminal progression and no skipping
+ok 100 - terminal progression and no skipping
+  ---
+  duration_ms: 0.317524
+  type: 'test'
+  ...
+# Subtest: log records and removes focus target
+ok 101 - log records and removes focus target
+  ---
+  duration_ms: 0.743439
+  type: 'test'
+  ...
+# Subtest: station has reachable objective at every stage (grid graph)
+ok 102 - station has reachable objective at every stage (grid graph)
+  ---
+  duration_ms: 1.160611
+  type: 'test'
+  ...
+# Subtest: complete mission by continuous movement and nearby interactions, without teleportation
+ok 103 - complete mission by continuous movement and nearby interactions, without teleportation
+  ---
+  duration_ms: 8.451135
+  type: 'test'
+  ...
+# Subtest: door animation is gradual, cannot pass early and never exceeds one
+ok 104 - door animation is gradual, cannot pass early and never exceeds one
+  ---
+  duration_ms: 0.163664
+  type: 'test'
+  ...
+# Subtest: new industrial props have collision and lie inside walkable cells
+ok 105 - new industrial props have collision and lie inside walkable cells
+  ---
+  duration_ms: 0.221611
+  type: 'test'
+  ...
+# Subtest: expanded auxiliary rooms reachable from neighbouring corridors
+ok 106 - expanded auxiliary rooms reachable from neighbouring corridors
+  ---
+  duration_ms: 0.226788
+  type: 'test'
+  ...
+# Subtest: expanded rooms reachable without crossing solids (sampled grid)
+ok 107 - expanded rooms reachable without crossing solids (sampled grid)
+  ---
+  duration_ms: 40.625878
+  type: 'test'
+  ...
+1..107
+# tests 107
+# suites 0
+# pass 107
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 820.281757
