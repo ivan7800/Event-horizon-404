@@ -9,6 +9,10 @@ on:
       - 'index.html'
       - 'style.css'
       - 'JUGAR.html'
+      - 'sw.js'
+      - 'manifest.webmanifest'
+      - 'icon.svg'
+      - '.github/workflows/quality.yml'
   pull_request:
   workflow_dispatch:
 permissions:

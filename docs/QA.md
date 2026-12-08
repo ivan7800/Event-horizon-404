@@ -1,3 +1,7 @@
+# RC4 candidate
+
+New tests cover storage corruption, invalid snapshots, quota failure, weapon timers, quality bounds, scope-limited offline cache and request filtering. CI software Chromium rendering remains required. Browser cache unit tests do not alone certify offline navigation, GPU performance or human completion. Hardware and balance acceptance outstanding.
+
 # RC3 candidate
 
 New tests exercise optional investigation availability, one-time rewards, progression-independent clues, save validation, scanner cooldown and event uniqueness. Actual CI and browser results must be checked on the current commit. Physical hardware and full human campaign remain unverified.

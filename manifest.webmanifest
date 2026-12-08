@@ -1,0 +1,19 @@
+{
+  "name": "EVENT HORIZON 404",
+  "short_name": "EH 404",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10171e",
+  "theme_color": "#10171e",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

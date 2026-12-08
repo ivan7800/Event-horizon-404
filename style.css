@@ -21,3 +21,5 @@
 #view[data-backend="webgl"]~#hud #weapon-view{visibility:hidden}
 
 #abyss-status{display:block;color:#c5a1ef;margin-top:.25rem;font-size:.72rem;letter-spacing:.04em}
+
+#offline-status{display:block;color:#a6c7c7;margin:.4rem 0}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #9af4df;outline-offset:3px}@media(prefers-reduced-motion:reduce){#grain,#scanline{animation:none!important}#weapon-view{transition:none!important}}

@@ -1,4 +1,7 @@
-# EVENT HORIZON 404 — Into the Abyss v1.0.0-rc.3
+# EVENT HORIZON 404 — Quality Assurance v1.0.0-rc.4
+
+RC4 adds validated manual and checkpoint saves with a previous-good backup, weapon timer preservation, graphics quality selection, reduced paused rendering, deck/distance filtering for dynamic WebGL objects, a scoped offline PWA shell, and keyboard focus improvements. The first successful online visit prepares offline files; use the same URL after installation. Offline availability depends on browser cache storage. Local JUGAR.html remains standalone. Quality gates cover simulation, save corruption, service-worker policies, reproducible build and software Chromium render. Physical GPU, controller and full human campaign remain acceptance tasks.
+
 
 Three optional investigations in the existing decks, each with a separate clue, keypad puzzle, one-time resource reward and an epilogue addition. Violet markers on the map identify accessible investigation objects. Complete them before leaving each deck; they never gate the main campaign. Six location-triggered paranormal events add radio messages, a transient apparition and sanity loss. Q / LT activates a six-second scanner revealing nearby hostile contacts on the map, with a 22-second cooldown and noise tradeoff. Save migration preserves old campaigns. No new rooms, physical weapons, recorded speech, or measured campaign length.
 
