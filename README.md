@@ -1,4 +1,7 @@
-# EVENT HORIZON 404 — Voices from the Void v0.9.0
+# EVENT HORIZON 404 — Final Frontier v1.0.0-rc.1
+
+RC1 adds three difficulty modes (incoming damage and oxygen consumption), a navigation route with accessible door guidance, an introductory equipment objective, saved audio/accessibility options, and safe automatic chapter checkpoints in a separate slot. New games replace only the automatic checkpoint; manual saves are preserved. Difficulty is fixed for the current campaign and stored in saves; legacy saves default to normal. Five elites have distinct telegraphed attacks and an enraged second phase at half health; evade or interrupt windups with fire. The Warden drains oxygen and the Anchor reduces sanity. No new weapons or fully animated bosses yet. Navigation is sampled and may fall back to straight-line guidance if no safe path is found. GitHub Pages is the official deployment.
+
 
 Survival horror espacial FPS independiente, NÉMESIS-09, año 2187. Esta versión amplía la demo anterior hasta una campaña compacta con doce hitos, siete sectores principales, una fractura temporal, 18 enemigos individuales de ocho arquetipos y cuatro finales. No es una campaña de 8–12 horas verificada ni la edición GOLD.
 
@@ -41,7 +44,7 @@ El mapa señala el objetivo en naranja y al jugador en verde. La flecha superior
 - `npm test` (Node 22): pruebas de simulación, incluida misión completa por movimiento continuo.
 - `python3 tools/build.py`: genera HTML autónomo reproducible.
 - `src/world.js`: simulación, mapa y objetivos; `src/render.js`: WebGL y compatibilidad; `src/main.js`: controles, HUD y audio.
-- Workflows de CI y GitHub Pages incluidos. Crear repositorio nuevo, subir el contenido a `main`, elegir Settings > Pages > Source > GitHub Actions. No se ha publicado todavía.
+- Workflows de CI y GitHub Pages incluidos. Crear repositorio nuevo, subir el contenido a `main`, elegir Settings > Pages > Source > GitHub Actions. La versión anterior está publicada en GitHub Pages.
 
 ## Procedencia
 

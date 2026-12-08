@@ -1,3 +1,8 @@
+# v1.0.0-rc.1 — Final Frontier
+
+- Route planner, starting equipment guidance, three difficulty modes, persistent settings, separate safe chapter checkpoints, and distinct two-phase elite attacks.
+- Preserve manual saves and legacy compatibility. No new weapons or art assets in this candidate.
+
 ## v0.9.0 — Voices from the Void
 
 - Motor de síntesis Web Audio original con siete ambientes musicales y mezcla reactiva.
