@@ -1,0 +1,86 @@
+name: Import v0.9
+on:
+  push:
+    branches: [main]
+    paths:
+      - EVENT-HORIZON-404-v0.9.0-Voices-from-the-Void.zip
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: import-v09
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.publish.outputs.commit }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify and extract exact release
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -f package.json
+          archive=EVENT-HORIZON-404-v0.9.0-Voices-from-the-Void.zip
+          echo "29b75890ed4e6bcf10a88f7bba9fd5716ac9d23bcea2c11e82148aad4be89759  $archive" | sha256sum --check
+          python3 - <<'PY'
+          import os, stat, zipfile
+          from pathlib import Path, PurePosixPath
+          root = Path(os.environ["RUNNER_TEMP"]) / "eh-import"
+          with zipfile.ZipFile("EVENT-HORIZON-404-v0.9.0-Voices-from-the-Void.zip") as z:
+              for item in z.infolist():
+                  p = PurePosixPath(item.filename)
+                  if p.is_absolute() or ".." in p.parts or p.parts[0] != "EVENT-HORIZON-404" or stat.S_ISLNK(item.external_attr >> 16):
+                      raise ValueError(f"Unexpected archive path: {item.filename}")
+              z.extractall(root)
+          PY
+      - name: Verify game before publication
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/eh-import/EVENT-HORIZON-404"
+          npm test
+          cp JUGAR.html "$RUNNER_TEMP/original-JUGAR.html"
+          python3 tools/build.py
+          cmp JUGAR.html "$RUNNER_TEMP/original-JUGAR.html"
+      - name: Import and publish source
+        id: publish
+        run: |
+          set -euo pipefail
+          src="$RUNNER_TEMP/eh-import/EVENT-HORIZON-404"
+          cp -a "$src"/README.md "$src"/JUGAR.html "$src"/tests "$src"/docs "$src"/style.css "$src"/tools "$src"/CHANGELOG.md "$src"/src "$src"/start-windows.bat "$src"/index.html "$src"/start-linux.sh "$src"/package.json .
+          chmod +x start-linux.sh
+          git rm -- EVENT-HORIZON-404-v0.9.0-Voices-from-the-Void.zip
+          git add -- README.md JUGAR.html tests docs style.css tools CHANGELOG.md src start-windows.bat index.html start-linux.sh package.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import EVENT HORIZON 404 v0.9.0 verified release"
+          git push origin HEAD:main
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: import
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.import.outputs.commit }}
+      - run: mkdir site && cp -r index.html style.css src JUGAR.html site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: deployment
