@@ -1,3 +1,9 @@
+# v1.0.0-rc.4 — Quality Assurance
+
+- Save validation and backup recovery; persist weapon timers.
+- Three rendering quality settings, paused-frame throttling and dynamic object filtering.
+- Scoped offline shell, manifest, icon and accessibility focus styles.
+
 # v1.0.0-rc.3 — Into the Abyss
 
 - Three optional investigations, six unique paranormal events, scanner tool, journal and epilogue additions.

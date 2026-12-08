@@ -10,6 +10,9 @@ on:
       - 'index.html'
       - 'style.css'
       - 'JUGAR.html'
+      - 'sw.js'
+      - 'manifest.webmanifest'
+      - 'icon.svg'
   workflow_dispatch:
 permissions:
   contents: read
@@ -30,7 +33,10 @@ jobs:
         with:
           node-version: '22'
       - run: npm test
-      - run: mkdir site && cp -r index.html style.css src JUGAR.html site/
+      - run: python3 tools/build.py && git diff --exit-code JUGAR.html
+      - run: python3 tools/browser_smoke.py
+      - run: python3 tools/browser_ui.py
+      - run: mkdir site && cp -r index.html style.css src JUGAR.html sw.js manifest.webmanifest icon.svg site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
