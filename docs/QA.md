@@ -1,3 +1,7 @@
+# RC2 candidate
+
+New tests cover eight enemy profiles, living/corpse/attack mesh geometry, orthonormal tube frames, first-person weapon geometry and movement, and industrial material IDs. These are geometry/math tests; they do not prove actual shader compilation, physical GPU rendering, frame rate or visual quality. Gameplay unchanged. Browser and hardware acceptance remain outstanding.
+
 # RC1 candidate
 
 New regression suite covers routing, difficulty migration, checkpoint eligibility and elite profiles. CI results must be checked on the actual commit. Physical GPU, controller, complete playthrough, subjective balance and browser persistence still require validation. No commercial quality claim.

@@ -1,3 +1,9 @@
+# v1.0.0-rc.2 — Industrial Horror
+
+- Eight oriented creature mesh profiles, articulated limbs, attack cues and corpse meshes.
+- Two WebGL first-person weapon meshes with reload/recoil motion; Canvas overlay retained.
+- Industrial pipes, grates, alloy/organic materials and improved black-hole shader; Canvas visual refinements.
+
 # v1.0.0-rc.1 — Final Frontier
 
 - Route planner, starting equipment guidance, three difficulty modes, persistent settings, separate safe chapter checkpoints, and distinct two-phase elite attacks.

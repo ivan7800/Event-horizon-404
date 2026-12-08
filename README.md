@@ -1,4 +1,7 @@
-# EVENT HORIZON 404 — Final Frontier v1.0.0-rc.1
+# EVENT HORIZON 404 — Industrial Horror v1.0.0-rc.2
+
+RC2: eight original procedural low-poly creature profiles, oriented articulated limbs, armor, visors and visible elite windups; both original weapons have a separate WebGL first-person mesh pass with recoil and reload motion. Canvas retains its SVG weapon overlay and receives enhanced creature sprites and vignette. Additional ceiling pipes, brackets and floor grates; new alloy and organic surface shaders; upgraded black-hole viewport. Lighting remains approximate and contact shadows are stylized, not real projected shadows. No new weapons, rooms or simulation rules. WebGL shader execution and visual quality require browser/GPU QA.
+
 
 RC1 adds three difficulty modes (incoming damage and oxygen consumption), a navigation route with accessible door guidance, an introductory equipment objective, saved audio/accessibility options, and safe automatic chapter checkpoints in a separate slot. New games replace only the automatic checkpoint; manual saves are preserved. Difficulty is fixed for the current campaign and stored in saves; legacy saves default to normal. Five elites have distinct telegraphed attacks and an enraged second phase at half health; evade or interrupt windups with fire. The Warden drains oxygen and the Anchor reduces sanity. No new weapons or fully animated bosses yet. Navigation is sampled and may fall back to straight-line guidance if no safe path is found. GitHub Pages is the official deployment.
 
