@@ -6,6 +6,8 @@ on:
       - 'tests/**'
       - 'tools/**'
       - 'package.json'
+      - 'package-lock.json'
+      - 'assets/**'
       - 'index.html'
       - 'style.css'
       - 'JUGAR.html'
@@ -25,9 +27,21 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: npm ci
       - run: npm test
       - run: python3 tools/build.py && git diff --exit-code JUGAR.html
       - name: Chromium renderer smoke test
         run: python3 tools/browser_smoke.py
       - name: Browser UI and offline acceptance
         run: python3 tools/browser_ui.py
+      - name: Install browser acceptance engines
+        run: npx playwright install --with-deps chromium firefox
+      - name: OMEGA browser acceptance
+        run: node tools/browser_omega.cjs chromium && node tools/browser_omega.cjs firefox
+      - name: Real WebGL captures and software timings
+        run: python3 tools/capture_scenes.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: omega-qa-${{ github.run_id }}-${{ github.run_attempt }}
+          path: docs/qa-rc5

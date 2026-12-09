@@ -1,3 +1,12 @@
+# v1.0.0-rc.5 — Némesis Reawakened / OMEGA
+
+- Five weapons with independent ammo, differentiated meshes and tool roles; stasis and three optional engineering puzzles.
+- Adaptive ambient director, chapter transmissions, distinct boss attack shapes, visual suspicion and short navigation cache.
+- Panoramic observatory, additional set dressing and two small optional spaces; retain all RC1–RC4 progression.
+- Interactive tutorial, accessibility/input settings, post-ending NG+, survival, local ending archive and safe saved chapter selection.
+- Static geometry submitted by deck, context recovery, RC4 migration and extended tests.
+- Original AI-generated promotional cover, standalone package, manuals and explicit acceptance report. Remains a release candidate.
+
 # v1.0.0-rc.4 — Quality Assurance
 
 - Save validation and backup recovery; persist weapon timers.

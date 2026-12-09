@@ -1,0 +1,20 @@
+{
+  "browser": "firefox",
+  "version": "153.0",
+  "checks": [
+    "menu",
+    "start",
+    "scanner",
+    "journal",
+    "save-backup-recovery",
+    "accessibility-persistence",
+    "engineering-puzzle-reward",
+    "ngplus-five-weapons",
+    "survival-start",
+    "ending-archive",
+    "offline-origin-stopped"
+  ],
+  "errors": [],
+  "fixtures": true,
+  "physicalHardware": false
+}

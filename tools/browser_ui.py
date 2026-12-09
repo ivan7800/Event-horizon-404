@@ -98,6 +98,7 @@ with tempfile.TemporaryDirectory() as tmp:
     for name in ('index.html','style.css','JUGAR.html','sw.js','manifest.webmanifest','icon.svg'):
         shutil.copy2(ROOT/name,site/name)
     shutil.copytree(ROOT/'src',site/'src')
+    shutil.copytree(ROOT/'assets',site/'assets')
     server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Handler,directory=str(temp/'site')))
     thread=threading.Thread(target=server.serve_forever,daemon=True)
     thread.start()

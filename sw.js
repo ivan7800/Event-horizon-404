@@ -1,8 +1,8 @@
 'use strict';
 const ROOT=new URL(self.registration.scope);
 const PREFIX='eh404:'+ROOT.pathname+':';
-const CACHE=PREFIX+'1.0.0-rc.4';
-const ASSETS=['./','index.html','style.css','src/world.js','src/render.js','src/audio.js','src/main.js','JUGAR.html','manifest.webmanifest','icon.svg'];
+const CACHE=PREFIX+'1.0.0-rc.5';
+const ASSETS=['./','index.html','style.css','src/world.js','src/render.js','src/audio.js','src/main.js','JUGAR.html','manifest.webmanifest','icon.svg','assets/cover-banner.png'];
 const URLS=ASSETS.map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(URLS))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

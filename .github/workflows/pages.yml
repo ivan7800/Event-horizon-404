@@ -7,6 +7,9 @@ on:
       - 'tests/**'
       - 'tools/**'
       - 'package.json'
+      - 'package-lock.json'
+      - 'assets/**'
+      - 'docs/**'
       - 'index.html'
       - 'style.css'
       - 'JUGAR.html'
@@ -30,11 +33,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: npm ci
       - run: npm test
       - run: python3 tools/build.py && git diff --exit-code JUGAR.html
       - run: python3 tools/browser_smoke.py
       - run: python3 tools/browser_ui.py
-      - run: mkdir site && cp -r index.html style.css src JUGAR.html sw.js manifest.webmanifest icon.svg site/
+      - run: npx playwright install --with-deps chromium firefox
+      - run: node tools/browser_omega.cjs chromium && node tools/browser_omega.cjs firefox
+      - run: python3 tools/package.py
+      - run: mkdir site && cp -r index.html style.css src assets JUGAR.html sw.js manifest.webmanifest icon.svg site/ && mkdir site/downloads && cp dist/*.zip site/downloads/
       - uses: actions/configure-pages@v5
       - name: Choose unique artifact name for this build attempt
         id: artifact

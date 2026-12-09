@@ -1,3 +1,7 @@
+# OMEGA RC5 — evidencia actual
+
+Consultar [OMEGA-REPORT.md](OMEGA-REPORT.md) y `qa-rc5/`. La edición RC5 añade pruebas de munición, migración, herramientas, director, reparaciones, supervivencia y patrones de élite. Las capturas son escenas preparadas del motor. El historial de abajo describe versiones anteriores, no sustituye la aceptación actual.
+
 # Pages deployment reliability
 
 RC4's custom deployment failed after successful tests: the initial artifact lookup returned zero matching artifacts, and retrying the same run created two artifacts named `github-pages`. Pages now separates build and deploy, names artifacts by run ID and build attempt, passes the exact name via the build job output, and checks visibility through the GitHub API before deployment. Failed deploy-only retries reuse the original build artifact. The game code, 142-test suite, browser checks and reproducible build requirements are unchanged. Deployment success must be confirmed on the new main commit.
